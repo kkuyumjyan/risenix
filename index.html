@@ -3,9 +3,8 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Compliance-Driven SRE &amp; DevOps for Healthcare &amp; Fintech | Risenix</title>
-    <meta name="description" content="DevOps & SRE for critical infrastructure. Kubernetes (GKE/EKS), compliance (HIPAA, SOC2, PCI-DSS), GitOps. Healthcare, fintech, government systems." />
-    <meta name="keywords" content="risenix, devops, sre, site reliability engineering, cloud engineering, kubernetes, gke, eks, aws, gcp, azure, infrastructure automation, ci/cd, observability, cloud architecture, reliability engineering, devops consulting, sre consulting, hipaa compliance, soc2, pci-dss, gitops, argocd, terraform, karpenter, healthcare devops, fintech infrastructure" />
+    <title>Risenix — Independent partner for software and infrastructure</title>
+    <meta name="description" content="Risenix helps businesses decide what to build, what to change and what to leave alone in their software and the systems behind it, and then does it together with their team." />
     <meta name="author" content="Risenix" />
     <meta name="theme-color" content="#ffffff" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
@@ -13,8 +12,8 @@
     <link rel="canonical" href="https://risenix.io/" />
 
     <!-- Open Graph / Twitter -->
-    <meta property="og:title" content="Compliance-Driven SRE &amp; DevOps for Healthcare &amp; Fintech | Risenix" />
-    <meta property="og:description" content="DevOps & SRE for critical infrastructure. Kubernetes (GKE/EKS), compliance (HIPAA, SOC2, PCI-DSS), GitOps. Healthcare, fintech, government systems." />
+    <meta property="og:title" content="Risenix — Independent partner for software and infrastructure" />
+    <meta property="og:description" content="Technology keeps changing. Good judgement doesn't. Risenix is an independent partner for software and infrastructure." />
     <meta property="og:site_name" content="Risenix" />
     <meta property="og:locale" content="en_US" />
     <meta property="og:type" content="website" />
@@ -22,12 +21,12 @@
     <meta property="og:image" content="https://risenix.io/og.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Compliance-Driven SRE &amp; DevOps for Healthcare &amp; Fintech" />
+    <meta property="og:image:alt" content="Risenix — Technology keeps changing. Good judgement doesn't." />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Compliance-Driven SRE &amp; DevOps for Healthcare &amp; Fintech | Risenix" />
-    <meta name="twitter:description" content="DevOps & SRE for critical infrastructure. Kubernetes (GKE/EKS), compliance (HIPAA, SOC2, PCI-DSS), GitOps. Healthcare, fintech, government systems." />
+    <meta name="twitter:title" content="Risenix — Independent partner for software and infrastructure" />
+    <meta name="twitter:description" content="Technology keeps changing. Good judgement doesn't. Risenix is an independent partner for software and infrastructure." />
     <meta name="twitter:image" content="https://risenix.io/og.png" />
-    <meta name="twitter:url" content="https://risenix.io/" />
+    <meta name="twitter:image:alt" content="Risenix — Technology keeps changing. Good judgement doesn't." />
 
     <!-- Favicons -->
     <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
@@ -36,588 +35,422 @@
     <link rel="icon" type="image/x-icon" href="favicon.ico" />
     <link rel="manifest" href="site.webmanifest" />
 
-    <!-- Structured Data for SEO -->
+    <link rel="preload" href="assets/fonts/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin />
+
+    <!-- Structured data -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Organization",
+      "@type": "ProfessionalService",
       "@id": "https://risenix.io/#org",
       "name": "Risenix",
-      "url": "https://risenix.io",
-      "logo": "https://risenix.io/logo.png",
+      "url": "https://risenix.io/",
+      "logo": "https://risenix.io/android-chrome-512x512.png",
       "image": "https://risenix.io/og.png",
-      "description": "DevOps and SRE engineering partner specializing in critical infrastructure for healthcare, fintech, and government systems. Kubernetes (GKE/EKS), compliance (HIPAA, SOC2, PCI-DSS), GitOps, and high-availability architecture.",
+      "slogan": "Order from chaos. Growth from precision.",
+      "description": "Independent technology partner. Risenix advises leadership on technology decisions and works hands-on with engineering teams on platforms, security, software delivery and the safe use of AI.",
       "email": "hello@risenix.io",
-      "sameAs": [],
+      "sameAs": ["https://www.linkedin.com/company/risenix-io"],
+      "areaServed": "Worldwide",
       "contactPoint": {
         "@type": "ContactPoint",
         "email": "hello@risenix.io",
-        "contactType": "Customer Service"
+        "contactType": "sales"
       },
-      "areaServed": "Worldwide",
-      "serviceType": ["DevOps", "SRE", "Cloud Architecture", "Software Engineering", "Infrastructure Automation", "HIPAA Compliance", "SOC2 Compliance", "PCI-DSS Compliance", "Kubernetes Consulting", "GitOps"]
+      "knowsAbout": [
+        "Technology advisory",
+        "Platform engineering",
+        "Cloud infrastructure",
+        "DevOps",
+        "Site reliability engineering",
+        "Information security and access management",
+        "Software delivery and CI/CD",
+        "Observability",
+        "AI in software engineering"
+      ]
     }
     </script>
 
     <style>
-        :root {
-            --bg: #ffffff;
-            --bg-2: #f8f9fa;
-            --text: #1a1f26;
-            --muted: #6b7280;
-            /* Professional enterprise colors - blue gradient theme */
-            --accent: #2563eb; /* Darker blue for better contrast on white */
-            --accent-light: #3b82f6;
-            --accent-dark: #1e40af;
-            --accent-2: #06b6d4; /* Tech cyan */
-            /* Blue for CTAs (matching logo theme) */
-            --cta: #2563eb;
-            --cta-light: #3b82f6;
-            --card: #ffffff;
-            --ok: #10b981;
-            --warn: #f59e0b;
+        @font-face {
+            font-family: "Inter";
+            src: url("assets/fonts/inter-latin-var.woff2") format("woff2");
+            font-weight: 400 700;
+            font-style: normal;
+            font-display: swap;
         }
-        * { box-sizing: border-box; }
-        html { scroll-behavior: smooth; }
-        html, body { margin:0; height:100%; }
-        body { position:relative; }
+
+        :root {
+            --ink: #0a1226;
+            --text: #2a3446;
+            --muted: #5b6577;
+            --line: #e3e7ee;
+            --soft: #f5f7fa;
+
+            /* Brand: taken from the Risenix leaf and wordmark */
+            --brand: #1d4ed8;
+            --brand-hover: #1e40af;
+            --brand-deep: #1e3a8a;
+            --navy: #0b1a3f;
+
+            --on-dark-muted: #aeb9d0;
+            --on-dark-line: rgba(255, 255, 255, 0.16);
+            --on-dark-accent: #8cc8ff;
+
+            --header-h: 72px;
+            --wrap: 1200px;
+            --gutter: clamp(20px, 4vw, 40px);
+            --section-y: clamp(80px, 11vw, 144px);
+        }
+
+        *, *::before, *::after { box-sizing: border-box; }
+        html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+        @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
         body {
-            font-family: system-ui, -apple-system, Segoe UI, Roboto, Inter, Ubuntu, Cantarell, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+            margin: 0;
+            font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            font-size: 17px;
+            line-height: 1.6;
             color: var(--text);
-            /* Clean white background */
-            background: var(--bg);
-            line-height: 1.55;
+            background: #fff;
             -webkit-font-smoothing: antialiased;
             -moz-osx-font-smoothing: grayscale;
+            font-feature-settings: "cv11", "ss01";
         }
-        a { color: var(--accent); text-decoration: none; }
-        a:hover { color: var(--accent-light); text-decoration: underline; }
+        svg { display: block; }
+        a { color: var(--brand); text-decoration: none; }
+        a:hover { color: var(--brand-hover); }
+        h1, h2, h3 { color: var(--ink); margin: 0; font-weight: 600; }
+        p { margin: 0; }
 
-        /* Layout */
-        main { padding-top: 73px; }
-        .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+        :focus-visible { outline: 2px solid var(--brand); outline-offset: 3px; border-radius: 4px; }
+        .dark :focus-visible { outline-color: var(--on-dark-accent); }
 
-        header { 
-            position: fixed !important; 
-            top: 0 !important; 
-            left: 0 !important;
-            right: 0 !important;
-            z-index: 10000 !important; 
-            backdrop-filter: saturate(120%) blur(8px); 
-            background: rgba(255,255,255,0.95) !important; 
-            border-bottom: 1px solid rgba(0,0,0,0.08); 
-            width: 100% !important;
-            display: block !important;
-            visibility: visible !important;
-            opacity: 1 !important;
-            transform: none !important;
-            pointer-events: auto !important;
+        .sr-only {
+            position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px;
+            overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
         }
-        .nav { 
-            display:flex !important; 
-            align-items:center; 
-            justify-content:space-between; 
-            padding: 14px 0; 
-            gap: 20px; 
-            position:relative; 
-            width: 100% !important;
-            visibility: visible !important;
+        .skip-link {
+            position: absolute; left: 16px; top: -100px; z-index: 100;
+            background: var(--ink); color: #fff; padding: 10px 16px; border-radius: 8px;
         }
-        .brand { display: flex; align-items: center; color: var(--text); }
-        .logo { width:60px; height:60px; display: block; transform: translateY(-2px); object-fit: contain; }
-        .brand span{ font-size: 1.6rem; font-weight: 600; line-height:1; color: var(--text); }
-        .menu { 
-            display:flex; 
-            gap:20px; 
-            align-items:center; 
-            visibility: visible;
-            opacity: 1;
-            position: relative;
+        .skip-link:focus { top: 12px; color: #fff; }
+
+        .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 var(--gutter); }
+
+        /* ---------- Buttons ---------- */
+        .btn {
+            display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+            min-height: 48px; padding: 0 22px; border-radius: 10px;
+            font: inherit; font-size: 16px; font-weight: 600; line-height: 1.2;
+            border: 1px solid transparent; cursor: pointer;
+            transition: background-color .15s ease, border-color .15s ease, color .15s ease;
         }
-        /* Ensure menu is always visible on large screens */
-        @media (min-width: 901px) {
+        .btn svg { width: 16px; height: 16px; flex: none; }
+        .btn-primary { background: var(--brand); color: #fff; }
+        .btn-primary:hover { background: var(--brand-hover); color: #fff; }
+        .btn-secondary { background: transparent; color: var(--ink); border-color: #c9d0dc; }
+        .btn-secondary:hover { border-color: var(--ink); color: var(--ink); }
+        .dark .btn-primary { background: #fff; color: var(--ink); }
+        .dark .btn-primary:hover { background: #dfe7f7; color: var(--ink); }
+        .dark .btn-secondary { color: #fff; border-color: rgba(255,255,255,.35); }
+        .dark .btn-secondary:hover { border-color: #fff; color: #fff; }
+
+        /* ---------- Header ---------- */
+        .site-header {
+            position: sticky; top: 0; z-index: 50;
+            background: rgba(255, 255, 255, 0.9);
+            -webkit-backdrop-filter: saturate(140%) blur(10px);
+            backdrop-filter: saturate(140%) blur(10px);
+            border-bottom: 1px solid var(--line);
+        }
+        .nav { display: flex; align-items: center; justify-content: space-between; height: var(--header-h); gap: 24px; }
+        .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--brand-deep); }
+        .brand:hover { color: var(--brand-deep); }
+        .brand svg { width: 20px; height: 32px; }
+        .brand span { font-size: 21px; font-weight: 650; letter-spacing: -0.015em; }
+
+        .menu { display: flex; align-items: center; gap: 32px; }
+        .menu a:not(.btn) { color: var(--text); font-size: 15px; font-weight: 500; }
+        .menu a:not(.btn):hover { color: var(--ink); }
+        .menu .btn { min-height: 40px; padding: 0 16px; font-size: 15px; }
+
+        .menu-toggle {
+            display: none; width: 44px; height: 44px; margin-right: -10px;
+            background: none; border: 0; color: var(--ink); cursor: pointer; border-radius: 8px;
+        }
+        .menu-toggle svg { width: 24px; height: 24px; margin: auto; }
+        .menu-toggle .icon-close { display: none; }
+        .menu-toggle[aria-expanded="true"] .icon-open { display: none; }
+        .menu-toggle[aria-expanded="true"] .icon-close { display: block; }
+
+        @media (max-width: 820px) {
+            .menu-toggle { display: block; }
             .menu {
-                display: flex !important;
-                visibility: visible !important;
-                opacity: 1 !important;
-                position: relative !important;
+                display: none;
+                position: absolute; top: var(--header-h); left: 0; right: 0;
+                flex-direction: column; align-items: stretch; gap: 0;
+                padding: 8px var(--gutter) 24px;
+                background: #fff; border-bottom: 1px solid var(--line);
+                box-shadow: 0 16px 32px rgba(10, 18, 38, 0.08);
             }
-            .menu-toggle {
-                display: none !important;
-            }
-        }
-        .menu a { color: var(--muted); font-weight:500; }
-        .cta { display:inline-block; background: var(--accent); color: white !important; font-weight:700; padding:10px 14px; border-radius:12px; box-shadow: 0 4px 16px rgba(37,99,235,0.3); transition: all 0.2s ease; }
-        .cta:hover{ text-decoration:none; background: var(--accent-light); color: white !important; transform: translateY(-1px); box-shadow: 0 6px 20px rgba(37,99,235,0.4); }
-
-        /* Mobile Menu */
-        .menu-toggle { display:none; background:none; border:none; color:var(--text); cursor:pointer; padding:8px; font-size:24px; z-index:1001; position:relative; }
-        .menu-toggle:hover { opacity:0.7; }
-        .menu-toggle:focus { outline:none; }
-        
-        @media (max-width: 900px) {
-            .menu-toggle { 
-                display:block !important; 
-            }
-            .nav {
-                position: relative;
-            }
-            .menu { 
-                display:none !important;
-                position:fixed !important;
-                top:73px !important;
-                left:0 !important;
-                right:0 !important;
-                width:100vw !important;
-                max-width:100vw !important;
-                z-index:1000;
-                background:rgba(255,255,255,0.98);
-                backdrop-filter:saturate(120%) blur(12px);
-                border-bottom:1px solid rgba(0,0,0,0.08);
-                flex-direction:column;
-                align-items:stretch;
-                justify-content:flex-start;
-                padding:20px;
-                gap:0;
-                max-height:calc(100vh - 73px);
-                overflow-y:auto;
-                box-shadow: 0 4px 20px rgba(0,0,0,0.1);
-                margin:0 !important;
-                transform:none !important;
-            }
-            .menu.active { 
-                display:flex !important; 
-            }
-            .menu a { 
-                padding:12px 0;
-                border-bottom:1px solid rgba(0,0,0,0.06);
-                width:100%;
-            }
-            .menu a:last-child { border-bottom:none; }
-            .menu .cta { 
-                margin-top:8px;
-                text-align:center;
-                color: white !important;
-            }
+            .menu.is-open { display: flex; }
+            .menu a:not(.btn) { padding: 14px 0; border-bottom: 1px solid var(--line); font-size: 17px; }
+            .menu .btn { margin-top: 20px; min-height: 48px; font-size: 16px; }
         }
 
-        /* Hero */
-        .hero { padding: 80px 0 40px; text-align:center; }
-        .eyebrow { color: var(--accent); font-weight:600; letter-spacing: .08em; text-transform: uppercase; font-size:12px; }
-        h1 { font-size: clamp(32px, 5vw, 56px); margin: 12px 0 14px; line-height: 1.1; }
-        .sub { max-width: 900px; margin: 0 auto 14px; color: var(--muted); font-size: 18px; }
-        .tagline { max-width: 820px; margin: 0 auto 10px; color: var(--text); font-size: 16px; font-weight: 600; letter-spacing: .01em; opacity: .85; }
-        .value-line { max-width: 920px; margin: 0 auto 22px; color: var(--muted); font-size: 16px; }
-        .badges { display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin: 10px 0 28px; }
-        .badge { border:1px solid rgba(37,99,235,0.3); color: var(--accent); padding:8px 12px; border-radius:999px; font-size:14px; background: rgba(37,99,235,0.1); font-weight:500; }
+        /* ---------- Shared section styles ---------- */
+        .section { padding: var(--section-y) 0; }
+        [id] { scroll-margin-top: calc(var(--header-h) + 16px); }
+        .section--soft { background: var(--soft); }
+        .dark { background: var(--navy); color: var(--on-dark-muted); }
+        .dark h2, .dark h3 { color: #fff; }
 
-        .hero-actions { display:grid; grid-template-columns: auto auto; gap:12px; justify-content:center; align-items:start; margin-top: 10px; }
-        .cta-proof { grid-column: 1; justify-self:center; font-size: 13px; color: var(--muted); font-weight: 600; }
-        @media (max-width: 640px) {
-            .hero-actions { grid-template-columns: 1fr; }
-            .hero-actions > a { justify-self: stretch; text-align:center; }
-            .cta-proof { grid-column: 1; }
+        .label {
+            display: inline-flex; align-items: center; gap: 12px;
+            font-size: 13px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase;
+            color: var(--brand);
         }
-        .btn-outline { border:1px solid rgba(0,0,0,0.18); padding:10px 14px; border-radius:12px; color: var(--text); }
-        .btn-outline:hover { background: rgba(0,0,0,0.04); text-decoration:none; }
+        .label::before { content: ""; width: 24px; height: 1px; background: currentColor; }
+        .dark .label { color: var(--on-dark-accent); }
 
-        /* Cards */
-        .section { padding: 60px 0; position:relative; z-index:1; }
-        .section[id] { scroll-margin-top: 80px; }
-        .section h2 { text-align:center; font-size: clamp(24px, 3vw, 36px); margin: 0 0 8px; }
-        .section .lead { text-align:center; color: var(--muted); margin: 0 auto 34px; max-width: 760px; }
+        h2 { font-size: clamp(30px, 3.8vw, 48px); line-height: 1.1; letter-spacing: -0.03em; }
 
-        .grid { display:grid; gap:16px; grid-template-columns: repeat(12, 1fr); }
-        .card { grid-column: span 12; background: var(--card); border: 1px solid rgba(0,0,0,0.08); border-radius: 12px; padding: 24px; transition: all 0.2s ease; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
-        .card:hover { border-color: rgba(37,99,235,0.3); box-shadow: 0 4px 16px rgba(37,99,235,0.15); }
-        @media (min-width: 720px) { .card { grid-column: span 4; } }
-        .card h3 { margin: 4px 0 6px; font-size: 20px; }
-        .card p { color: var(--muted); margin: 0; }
-        .card .icon { width:36px; height:36px; border-radius:10px; display:grid; place-items:center; background:rgba(37,99,235,0.1); margin-bottom:10px; box-shadow: inset 0 0 0 1px rgba(37,99,235,0.1); }
+        /* Editorial two-column layout: heading left, prose right */
+        .split { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(32px, 6vw, 96px); align-items: start; }
+        .split h2 { margin-top: 20px; }
+        .prose p { font-size: clamp(17px, 1.5vw, 19px); line-height: 1.65; }
+        .prose p + p { margin-top: 20px; }
+        @media (max-width: 900px) { .split { grid-template-columns: 1fr; } }
 
-        /* Process */
-        .process { display:grid; gap:12px; grid-template-columns: repeat(4, 1fr); margin-top: 18px; }
-        .step { background: rgba(37,99,235,0.05); border:1px solid rgba(37,99,235,0.15); padding:14px; border-radius:12px; text-align:center; }
-        .step b { display:block; font-size:14px; margin-bottom:6px; color: var(--accent); letter-spacing:.06em; }
+        /* ---------- Hero ---------- */
+        .hero { position: relative; overflow: hidden; padding: clamp(80px, 12vw, 160px) 0 clamp(80px, 11vw, 140px); }
+        .hero::before {
+            content: ""; position: absolute; inset: 0; pointer-events: none;
+            background-image:
+                linear-gradient(var(--line) 1px, transparent 1px),
+                linear-gradient(90deg, var(--line) 1px, transparent 1px);
+            background-size: 72px 72px;
+            background-position: -1px -1px;
+            -webkit-mask-image: radial-gradient(ellipse 70% 80% at 85% 0%, #000 0%, transparent 70%);
+            mask-image: radial-gradient(ellipse 70% 80% at 85% 0%, #000 0%, transparent 70%);
+            opacity: .7;
+        }
+        .hero .wrap { position: relative; }
+        .hero h1 {
+            margin: 24px 0 32px; max-width: 17ch;
+            font-size: clamp(40px, 6vw, 80px); line-height: 1.04; letter-spacing: -0.04em;
+        }
+        .hero h1 .accent { display: block; color: var(--brand-deep); }
+        .hero-lead { max-width: 640px; font-size: clamp(18px, 1.7vw, 21px); line-height: 1.55; }
+        .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 40px; }
+        @media (max-width: 560px) { .hero-actions .btn { flex: 1 1 100%; } }
 
-        /* Values */
-        .values { display:grid; gap:16px; grid-template-columns: repeat(12, 1fr); margin-top:10px; }
-        .value { grid-column: span 12; border-left: 3px solid var(--accent); padding: 12px 16px; background: rgba(37,99,235,0.08); border-radius: 10px; }
-        @media (min-width: 720px) { .value { grid-column: span 6; } }
+        /* ---------- Approach ---------- */
+        .quote {
+            margin: clamp(56px, 8vw, 96px) 0 0; padding-top: clamp(32px, 4vw, 48px);
+            border-top: 1px solid var(--line);
+            font-size: clamp(28px, 3.6vw, 46px); line-height: 1.15; letter-spacing: -0.03em;
+            font-weight: 500; color: var(--ink); max-width: 980px;
+        }
+        .quote span { color: var(--brand-deep); }
 
-        /* Technologies */
-        .tech-grid { display:grid; gap:20px; grid-template-columns: repeat(12, 1fr); margin-top: 20px; }
-        .tech-category { grid-column: span 12; background: var(--card); border: 1px solid rgba(0,0,0,0.08); border-radius: 12px; padding: 16px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
-        @media (min-width: 720px) { .tech-category { grid-column: span 6; } }
-        @media (min-width: 1024px) { .tech-category { grid-column: span 4; } }
-        .tech-category h3 { margin: 0 0 10px; font-size: 16px; color: var(--accent); }
-        .tech-tags { color: var(--muted); font-size: 14px; line-height: 1.6; }
+        /* ---------- Contact ---------- */
+        .contact { background: var(--ink); }
+        .contact-inner { max-width: 760px; }
+        .contact h2 { margin: 20px 0 20px; }
+        .contact-lead { font-size: clamp(17px, 1.5vw, 19px); }
+        .contact-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 36px; }
+        .contact-alt { margin-top: 20px; font-size: 15px; }
+        @media (max-width: 560px) { .contact-actions .btn { flex: 1 1 100%; } }
 
-        /* Contact */
-        .contact { text-align:center; }
-        .contact-actions { display:flex; flex-direction:column; align-items:center; gap:10px; margin-top: 8px; }
-        .contact .mail { display:inline-flex; align-items:center; gap:10px; padding: 12px 16px; border-radius: 14px; background: var(--bg-2); border:1px solid rgba(0,0,0,0.08); font-weight:700; }
-        .contact small { display:block; color: var(--muted); margin-top:10px; }
-
-        footer { padding: 30px 0 60px; color: var(--muted); border-top:1px solid rgba(0,0,0,0.06); margin-top:40px; }
-        footer nav a:hover { color: var(--accent); text-decoration: none; }
-
-        /* Utility */
-        .sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+        /* ---------- Footer ---------- */
+        .site-footer { padding: 48px 0 40px; border-top: 1px solid var(--line); font-size: 15px; color: var(--muted); }
+        .footer-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; align-items: center; }
+        .footer-tagline { color: var(--brand-deep); font-weight: 600; }
+        .footer-bottom { margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+        .footer-links { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+        .footer-bottom a { color: var(--text); }
+        .footer-bottom a:hover { color: var(--ink); }
     </style>
 </head>
 <body>
-<header>
+<!-- Brand mark (leaf), reused in header and footer -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <defs>
+        <linearGradient id="leaf-fill" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#22c3f5" />
+            <stop offset=".5" stop-color="#1d6fe0" />
+            <stop offset="1" stop-color="#1e2f94" />
+        </linearGradient>
+        <symbol id="mark" viewBox="0 0 40 64">
+            <path d="M20 1.5 30.5 15v26.5c0 6.5-4.6 11-10.5 14-5.9-3-10.5-7.5-10.5-14V15z" fill="url(#leaf-fill)" />
+            <g stroke="#fff" stroke-width="1.6" stroke-linecap="round" fill="none">
+                <path d="M20 8.5v45" />
+                <path d="M10 16.5l8.6 7.5M30 16.5l-8.6 7.5M10 26.5l8.6 7.5M30 26.5l-8.6 7.5M10 36.5l8.6 7.5M30 36.5l-8.6 7.5" />
+            </g>
+            <path d="M20 55v7" stroke="#1e3a8a" stroke-width="2.6" stroke-linecap="round" />
+        </symbol>
+    </defs>
+</svg>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-header">
     <div class="wrap nav">
-        <a class="brand" href="#top">
-            <img src="logo.png" alt="Risenix" class="logo" />
+        <a class="brand" href="#top" aria-label="Risenix, back to top">
+            <svg aria-hidden="true" focusable="false"><use href="#mark" /></svg>
             <span>Risenix</span>
         </a>
-        <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
-        <nav class="menu" aria-label="Primary">
-            <a href="#services">Services</a>
-            <a href="#technologies">Technologies</a>
-            <a href="#industries">Industries</a>
-            <a href="#approach">Approach</a>
-            <a href="#principles">Principles</a>
-            <a href="#trust">Why Trust Us</a>
-            <a class="cta" href="#contact">Work with us</a>
+        <button class="menu-toggle" type="button" aria-controls="primary-menu" aria-expanded="false">
+            <span class="sr-only">Menu</span>
+            <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+            <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" /></svg>
+        </button>
+        <nav class="menu" id="primary-menu" aria-label="Primary">
+            <a href="#approach">How we work</a>
+            <a href="#what">What we do</a>
+            <a class="btn btn-primary" href="#contact">Start a conversation</a>
         </nav>
     </div>
 </header>
 
-<main id="top">
-    <section class="hero wrap">
-        <div class="eyebrow">DevOps • SRE • Cloud • Compliance-Ready Infrastructure</div>
-        <h1>Compliance-Driven SRE &amp; DevOps for Healthcare &amp; Fintech</h1>
-        <p class="sub">We identify and fix your reliability &amp; compliance gaps in 2–4 weeks — then operate your infrastructure with monthly SLAs that withstand audits.</p>
-        <p class="tagline">Order from chaos. Growth from precision.</p>
-        <p class="value-line">We help healthcare and fintech teams reduce incidents, pass audits, and scale their cloud infrastructure without hiring full-time SREs.</p>
-        <div class="badges">
-            <span class="badge">HIPAA Ready</span>
-            <span class="badge">PCI-DSS</span>
-            <span class="badge">SOC2</span>
-            <span class="badge">GitOps</span>
-            <span class="badge">Kubernetes</span>
-            <span class="badge">High availability</span>
-        </div>
-        <div class="hero-actions">
-            <a class="cta" href="https://calendly.com/karapet-kuyumjyan/30min" target="_blank" rel="noopener">Book a 20-minute consultation</a>
-            <a class="btn-outline" href="#services">Explore services</a>
-            <div class="cta-proof">10+ years building secure, compliant, audit-ready infrastructure.</div>
-        </div>
-    </section>
-
-    <section id="services" class="section wrap">
-        <h2>What we do</h2>
-        <p class="lead">Pragmatic engineering, battle‑tested operations, and clean delivery—tailored to where you are today and where you need to go next.</p>
-        <div class="grid">
-            <article class="card">
-                <div class="icon" aria-hidden="true">🛡️</div>
-                <h3>DevOps & SRE</h3>
-                <p>GitOps workflows (ArgoCD), custom Kubernetes operators, SDLC automation with security scanning, secrets management, and multi-cluster orchestration. We design SLIs/SLOs, harden pipelines, and reduce toil.</p>
-            </article>
-            <article class="card">
-                <div class="icon" aria-hidden="true">☁️</div>
-                <h3>Cloud & Scale</h3>
-                <p>GKE and EKS with Karpenter autoscaling, custom Terraform modules, multi-account AWS Organizations, cross-region networking, and compliance-ready infrastructure (HIPAA, SOC2, PCI-DSS).</p>
-            </article>
-            <article class="card">
-                <div class="icon" aria-hidden="true">🧩</div>
-                <h3>Software Engineering</h3>
-                <p>Platform engineering, API design, microservices, database infrastructure (Oracle, PostgreSQL), and legacy system modernization. Services that are simple to operate, measured, maintainable, and well-observed.</p>
-            </article>
-        </div>
-    </section>
-
-    <section id="technologies" class="section wrap">
-        <h2>Technologies We Work With</h2>
-        <p class="lead">Deep expertise across the modern DevOps and cloud stack, from infrastructure to compliance.</p>
-        <div class="tech-grid">
-            <div class="tech-category">
-                <h3>Infrastructure & Orchestration</h3>
-                <div class="tech-tags">Kubernetes (GKE, EKS, custom operators, Karpenter), Terraform (custom modules, multi-cloud), Helm, GitOps (ArgoCD), VMware, virtualization</div>
-            </div>
-            <div class="tech-category">
-                <h3>Cloud Platforms</h3>
-                <div class="tech-tags">Google Cloud Platform (GKE, networking, IAM), AWS (EKS, Organizations, multi-account), Azure</div>
-            </div>
-            <div class="tech-category">
-                <h3>CI/CD & Automation</h3>
-                <div class="tech-tags">GitHub Actions, GitLab CI/CD, Jenkins, Bitbucket Pipelines, CircleCI, TeamCity, security scanning automation, SDLC pipeline design</div>
-            </div>
-            <div class="tech-category">
-                <h3>Databases & Data</h3>
-                <div class="tech-tags">Oracle, PostgreSQL, MySQL, database clustering, high availability, data platform architecture</div>
-            </div>
-            <div class="tech-category">
-                <h3>Networking & Security</h3>
-                <div class="tech-tags">Core networking, routing, site-to-site VPNs, firewall configuration, multi-region connectivity, compliance implementation (HIPAA, SOC2, PCI-DSS)</div>
-            </div>
-            <div class="tech-category">
-                <h3>Monitoring & Observability</h3>
-                <div class="tech-tags">Prometheus, Grafana, ELK stack, centralized logging, infrastructure monitoring, Datadog</div>
+<main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="wrap">
+            <p class="label">Independent partner for software and infrastructure</p>
+            <h1 id="hero-title">Technology keeps changing. <span class="accent">Good judgement doesn’t.</span></h1>
+            <p class="hero-lead">We help businesses decide what to build, what to change and what to leave alone in their software and the systems behind it. Then we do it together with their team.</p>
+            <div class="hero-actions">
+                <a class="btn btn-primary" href="#contact">
+                    Start a conversation
+                    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" /></svg>
+                </a>
+                <a class="btn btn-secondary" href="#approach">How we work</a>
             </div>
         </div>
     </section>
 
-    <section id="industries" class="section wrap">
-        <h2>Industries We Serve</h2>
-        <p class="lead">We specialize in critical infrastructure where reliability, security, and compliance are non-negotiable.</p>
-        <div class="grid">
-            <article class="card">
-                <div class="icon" aria-hidden="true">💳</div>
-                <h3>Financial Services & Fintech</h3>
-                <p>PCI-DSS compliant infrastructure, high-availability payment systems, secure multi-region deployments, and financial data protection.</p>
-            </article>
-            <article class="card">
-                <div class="icon" aria-hidden="true">🏥</div>
-                <h3>Healthcare & Life Sciences</h3>
-                <p>HIPAA-compliant cloud infrastructure, pharma manufacturing systems, AI/ML healthcare platforms, secure data handling, and compliance automation.</p>
-            </article>
-            <article class="card">
-                <div class="icon" aria-hidden="true">🏛️</div>
-                <h3>Government & Critical Infrastructure</h3>
-                <p>High-availability systems, secure networking and routing, database clusters and virtualization, multi-site connectivity, and mission-critical operations.</p>
-            </article>
-            <article class="card">
-                <div class="icon" aria-hidden="true">☁️</div>
-                <h3>SaaS & Technology</h3>
-                <p>Kubernetes at scale (GKE, EKS), multi-tenant architectures, cost optimization, and high-growth platform engineering.</p>
-            </article>
+    <!-- How we work -->
+    <section class="section section--soft" id="approach" aria-labelledby="approach-title">
+        <div class="wrap">
+            <div class="split">
+                <div>
+                    <p class="label">How we work</p>
+                    <h2 id="approach-title">We build on what you have.</h2>
+                </div>
+                <div class="prose">
+                    <p>Every company we meet has done many things well, often under pressure and with little time. We start by listening, to leadership and to the engineers who keep things running, and we take what already works seriously.</p>
+                    <p>Some systems are held together by hand. We don’t tear things down for the sake of it. We build around them, step by step, until the old way is simply no longer needed.</p>
+                </div>
+            </div>
+            <p class="quote">We prefer evolution to revolution, <span>and we know when a company needs the other.</span></p>
         </div>
     </section>
 
-    <section id="approach" class="section wrap">
-        <h2>How we work</h2>
-        <p class="lead">Calm, disciplined execution. We cut through noise, focus on outcomes, and leave teams stronger than we found them.</p>
-        <div class="process">
-            <div class="step"><b>01 • Assess</b>Infrastructure and compliance gap analysis, performance and cost baseline, risk assessment for critical systems, architecture review.</div>
-            <div class="step"><b>02 • Stabilize</b>Implement monitoring and alerting, security automation and scanning, secrets management, incident response procedures, compliance controls implementation.</div>
-            <div class="step"><b>03 • Scale</b>Kubernetes at scale (GKE/EKS with Karpenter), multi-account/multi-region architecture, custom Terraform modules, cost optimization, high-availability design.</div>
-            <div class="step"><b>04 • Evolve</b>GitOps workflows (ArgoCD), documentation and runbooks, team enablement and knowledge transfer, continuous improvement practices.</div>
+    <!-- What we do -->
+    <section class="section" id="what" aria-labelledby="what-title">
+        <div class="wrap split">
+            <div>
+                <p class="label">What we do</p>
+                <h2 id="what-title">We see what’s hard to see from the inside.</h2>
+            </div>
+            <div class="prose">
+                <p>Some businesses build their software, others buy it. Some own their infrastructure, others rent it. Either way, when things slow down, break too often or turn into arguments, the real cause is rarely where it first appears.</p>
+                <p>We bring an independent, outside view. We don’t resell products or take commissions from vendors, so that view serves only your business. We look at the whole picture, find where the work gets stuck, and help people solve it together.</p>
+                <p>Then we act, hands-on. We build and improve the platforms your software runs on and the way it is built, released, secured and kept running, and we help you hire and train the people who will run it. For a few months or for years, for as long as it’s useful.</p>
+                <p>When we finish, your team runs what we built together. If you still call us, it should be because you want to, not because you have to.</p>
+            </div>
         </div>
     </section>
 
-    <section id="principles" class="section wrap">
-        <h2>Principles we stand by</h2>
-        <p class="lead">Perfection as a practice—not an accident. Reliability, clarity, and disciplined improvement are the heart of our craft.</p>
-        <div class="values">
-            <div class="value"><strong>Reliability first.</strong> Uptime is a product feature. We engineer for failure and recovery.</div>
-            <div class="value"><strong>Clarity over complexity.</strong> Simple beats clever. We design for operability.</div>
-            <div class="value"><strong>Measured growth.</strong> We scale with data: SLIs, error budgets, and cost signals.</div>
-            <div class="value"><strong>Discipline & ownership.</strong> We document, automate, and leave a clean trail.</div>
+    <!-- Today: the only section about the present moment. Rewrite it about once a year. -->
+    <section class="section section--soft" id="today" aria-labelledby="today-title">
+        <div class="wrap split">
+            <div>
+                <p class="label">Today</p>
+                <h2 id="today-title">AI changes how software is made.</h2>
+            </div>
+            <div class="prose">
+                <p>Anyone can now generate thousands of lines of code in an afternoon. Deciding which of them should exist, and running them safely in production, is still the hard part.</p>
+                <p>We help teams bring AI into their engineering in a way that holds up: clear boundaries, real context, and someone accountable for the result.</p>
+            </div>
         </div>
     </section>
 
-    <section id="trust" class="section wrap">
-        <h2>Why Trust Risenix</h2>
-        <p class="lead">Enterprise-grade reliability and compliance expertise for critical infrastructure.</p>
-        <div class="grid" style="margin-top: 30px;">
-            <article class="card">
-                <div class="icon" aria-hidden="true">🔒</div>
-                <h3>Compliance Expertise</h3>
-                <p>Proven track record implementing HIPAA, SOC2, and PCI-DSS compliant infrastructure for healthcare, fintech, and government systems.</p>
-            </article>
-            <article class="card">
-                <div class="icon" aria-hidden="true">⚡</div>
-                <h3>Battle-Tested</h3>
-                <p>Experience across 100+ production systems, from critical government infrastructure to high-scale healthcare platforms.</p>
-            </article>
-            <article class="card">
-                <div class="icon" aria-hidden="true">🎯</div>
-                <h3>Reliability First</h3>
-                <p>We engineer for failure and recovery. Uptime is a product feature, not an afterthought.</p>
-            </article>
+    <!-- Contact -->
+    <section class="section dark contact" id="contact" aria-labelledby="contact-title">
+        <div class="wrap">
+            <div class="contact-inner">
+                <p class="label">Contact</p>
+                <h2 id="contact-title">Start a conversation.</h2>
+                <p class="contact-lead">Tell us where you are and where you want to be. We’ll listen first.</p>
+                <div class="contact-actions">
+                    <a class="btn btn-primary" href="https://calendly.com/karapet-kuyumjyan/30min" target="_blank" rel="noopener">
+                        Book a call
+                        <span class="sr-only">(opens in a new tab)</span>
+                        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4" /></svg>
+                    </a>
+                    <a class="btn btn-secondary" href="mailto:hello@risenix.io">hello@risenix.io</a>
+                </div>
+                <p class="contact-alt">Prefer Telegram or WhatsApp? Mention it in your email and we’ll follow up there.</p>
+            </div>
         </div>
-    </section>
-
-    <section id="contact" class="section wrap contact">
-        <h2>Let's talk</h2>
-        <p class="lead">Tell us where things hurt—or where you want to go next. We'll bring calm, clarity, and momentum.</p>
-        <div class="contact-actions">
-            <a class="cta" href="https://calendly.com/karapet-kuyumjyan/30min" target="_blank" rel="noopener">Book a 20-minute consultation</a>
-            <a class="mail" href="mailto:hello@risenix.io" aria-label="Email hello at risenix dot io">
-                ✉️ hello@risenix.io
-            </a>
-        </div>
-        <small>Prefer Telegram/WhatsApp? Add a note in your email and we'll follow up.</small>
     </section>
 </main>
 
-<footer>
+<footer class="site-footer">
     <div class="wrap">
-        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:20px; margin-bottom:20px;">
-            <div>© <span id="y"></span> Risenix. All rights reserved.</div>
-            <!-- Future links can be added here:
-            <nav style="display:flex; gap:20px;">
-                <a href="/blog" style="color:var(--muted);">Blog</a>
-                <a href="/resources" style="color:var(--muted);">Resources</a>
-                <a href="/case-studies" style="color:var(--muted);">Case Studies</a>
-            </nav>
-            -->
+        <div class="footer-top">
+            <a class="brand" href="#top" aria-label="Risenix, back to top">
+                <svg aria-hidden="true" focusable="false"><use href="#mark" /></svg>
+                <span>Risenix</span>
+            </a>
+            <p class="footer-tagline">Order from chaos. Growth from precision.</p>
+        </div>
+        <div class="footer-bottom">
+            <span>© <span id="year">2026</span> Risenix. All rights reserved.</span>
+            <span class="footer-links">
+                <a href="https://www.linkedin.com/company/risenix-io" target="_blank" rel="noopener">LinkedIn<span class="sr-only"> (opens in a new tab)</span></a>
+                <a href="mailto:hello@risenix.io">hello@risenix.io</a>
+            </span>
         </div>
     </div>
 </footer>
 
 <script>
-    // Set current year
-    document.getElementById('y').textContent = new Date().getFullYear();
-    
-    // Ensure header always stays visible
-    const header = document.querySelector('header');
-    const menuToggle = document.querySelector('.menu-toggle');
-    
-    function ensureHeaderVisible() {
-        if (header) {
-            header.style.display = 'block';
-            header.style.visibility = 'visible';
-            header.style.opacity = '1';
-            header.style.position = 'fixed';
-            header.style.top = '0';
-            header.style.left = '0';
-            header.style.right = '0';
-            header.style.zIndex = '10000';
-            header.style.width = '100%';
+    (function () {
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        var toggle = document.querySelector('.menu-toggle');
+        var menu = document.getElementById('primary-menu');
+        if (!toggle || !menu) return;
+
+        function setOpen(open) {
+            menu.classList.toggle('is-open', open);
+            toggle.setAttribute('aria-expanded', String(open));
         }
-        
-        // Ensure menu is always visible on large screens, hidden on mobile
-        const menu = document.querySelector('.menu');
-        if (menu) {
-            if (window.innerWidth > 900) {
-                menu.style.display = 'flex';
-                menu.style.visibility = 'visible';
-                menu.style.opacity = '1';
-                menu.style.position = 'relative';
-            } else {
-                // On mobile, only show if active
-                if (!menu.classList.contains('active')) {
-                    menu.style.display = 'none';
-                }
-            }
-        }
-        
-        // Ensure nav is visible
-        const nav = document.querySelector('.nav');
-        if (nav) {
-            nav.style.display = 'flex';
-            nav.style.visibility = 'visible';
-        }
-        
-        // Hamburger visibility
-        if (menuToggle) {
-            if (window.innerWidth <= 900) {
-                menuToggle.style.display = 'block';
-                menuToggle.style.visibility = 'visible';
-            } else {
-                menuToggle.style.display = 'none';
-            }
-        }
-    }
-    
-    // Ensure header is always visible
-    ensureHeaderVisible();
-    
-    // Continuous check to ensure header stays visible (runs every 100ms)
-    setInterval(ensureHeaderVisible, 100);
-    
-    // Check on scroll (but don't interfere with menu)
-    let isScrolling = false;
-    window.addEventListener('scroll', () => {
-        ensureHeaderVisible();
-        isScrolling = true;
-        clearTimeout(window.scrollTimeout);
-        window.scrollTimeout = setTimeout(() => {
-            isScrolling = false;
-        }, 150);
-    });
-    
-    // Also check on resize
-    window.addEventListener('resize', () => {
-        ensureHeaderVisible();
-        // Update menu visibility based on screen size
-        const menu = document.querySelector('.menu');
-        const menuToggle = document.querySelector('.menu-toggle');
-        
-        if (window.innerWidth > 900) {
-            // Large screen: show menu, hide hamburger
-            if (menu) {
-                menu.style.display = 'flex';
-                menu.classList.remove('active');
-            }
-            if (menuToggle) {
-                menuToggle.style.display = 'none';
-            }
-        } else {
-            // Small screen: hide menu (unless active), show hamburger
-            if (menu && !menu.classList.contains('active')) {
-                menu.style.display = 'none';
-            }
-            if (menuToggle) {
-                menuToggle.style.display = 'block';
-            }
-        }
-    });
-    
-    // Check when page becomes visible (tab switch)
-    document.addEventListener('visibilitychange', ensureHeaderVisible);
-    
-    // Check on hash change (anchor link navigation)
-    window.addEventListener('hashchange', () => {
-        setTimeout(ensureHeaderVisible, 100);
-        setTimeout(ensureHeaderVisible, 300);
-        setTimeout(ensureHeaderVisible, 500);
-    });
-    
-    // Mobile menu toggle
-    const menu = document.querySelector('.menu');
-    let menuLinkClicked = false;
-    
-    function closeMenu() {
-        if (menu && menuToggle) {
-            menu.classList.remove('active');
-            menuToggle.setAttribute('aria-expanded', 'false');
-        }
-    }
-    
-    if (menuToggle && menu) {
-        menuToggle.addEventListener('click', () => {
-            const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true';
-            menu.classList.toggle('active');
-            menuToggle.setAttribute('aria-expanded', !isExpanded);
+
+        toggle.addEventListener('click', function () {
+            setOpen(toggle.getAttribute('aria-expanded') !== 'true');
         });
-        
-        // Close menu when clicking a link
-        menu.querySelectorAll('a').forEach(link => {
-            link.addEventListener('click', (e) => {
-                menuLinkClicked = true;
-                closeMenu();
-                
-                // Aggressively ensure header stays visible after link click
-                setTimeout(ensureHeaderVisible, 50);
-                setTimeout(ensureHeaderVisible, 150);
-                setTimeout(ensureHeaderVisible, 300);
-                setTimeout(ensureHeaderVisible, 500);
-                setTimeout(ensureHeaderVisible, 1000);
-                
-                // Reset flag after a short delay
-                setTimeout(() => {
-                    menuLinkClicked = false;
-                }, 500);
-            });
+        menu.addEventListener('click', function (e) {
+            if (e.target.closest('a')) setOpen(false);
         });
-        
-        // Close menu when clicking outside (but not immediately after a menu link click or during scroll)
-        document.addEventListener('click', (e) => {
-            if (menuLinkClicked || isScrolling) return;
-            
-            if (menu.classList.contains('active') && 
-                !menu.contains(e.target) && 
-                !menuToggle.contains(e.target)) {
-                closeMenu();
+        document.addEventListener('keydown', function (e) {
+            if (e.key === 'Escape' && menu.classList.contains('is-open')) {
+                setOpen(false);
+                toggle.focus();
             }
         });
-    }
+        document.addEventListener('click', function (e) {
+            if (menu.classList.contains('is-open') && !menu.contains(e.target) && !toggle.contains(e.target)) setOpen(false);
+        });
+        window.matchMedia('(min-width: 821px)').addEventListener('change', function (e) {
+            if (e.matches) setOpen(false);
+        });
+    })();
 </script>
 </body>
 </html>
